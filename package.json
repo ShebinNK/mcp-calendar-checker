@@ -1,0 +1,20 @@
+{
+  "name": "firstmcpserver",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.4",
+    "dotenv": "^17.2.1",
+    "googleapis": "^159.0.0",
+    "nodemon": "^3.1.10",
+    "zod": "^3.25.76"
+  }
+}
